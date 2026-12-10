@@ -8,8 +8,8 @@
     />
     <title>APS Digital Labs · 3D websites that glow</title>
     <meta
-      name="claude:search"
-      content="Marketing site for APS Digital Labs, a web design agency for startups and SaaS teams. A full-screen interactive 3D scene (Three.js) with orbiting coloured lights reacts to scroll and touch. Visitors can switch lighting presets and intensity, and browse services on AI-assisted design systems and developer experience. Responsive for phone and laptop."
+      name="description"
+      content="APS Digital Labs designs conversion-focused websites for startups and SaaS teams."
     />
     <style>
       :root {
@@ -339,6 +339,11 @@
         nav a {
           display: none;
         }
+        nav a.research-link {
+          display: inline-block;
+          font-size: 12px;
+          white-space: nowrap;
+        }
         section {
           min-height: auto;
           padding: 110px 18px 60px;
@@ -359,6 +364,20 @@
     </style>
   </head>
   <body>
+     <div class="switch">
+      <div class="seg1" role="navigation" aria-label="APS websites">
+        <a
+          id="dl"
+          href="https://adhirajpratapsingh.in/"
+          >APS Digital Labs</a
+        ><a
+          class="on"
+          href="https://research.adhirajpratapsingh.in/"
+          aria-current="page"
+          >APS Research Labs</a
+        >
+      </div>
+    </div>
     <canvas id="gl" aria-hidden="true"></canvas>
     <header>
       <div class="logo">APS<i>◐</i> Digital Labs</div>
@@ -366,6 +385,11 @@
         <a href="#services">Services</a><a href="#lights">Lights</a
         ><a href="#work">Work</a><a href="#local">Local business</a
         ><a href="#pricing">Pricing</a><a href="#contact">Contact</a
+        ><a
+          class="research-link"
+          href="https://research.adhirajpratapsingh.in/"
+          style="color: var(--acc2); font-weight: 600"
+          >APS Research Labs →</a
         ><button id="theme" aria-label="Toggle theme">◐</button>
       </nav>
     </header>
